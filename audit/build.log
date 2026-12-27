@@ -1,0 +1,30 @@
+Lean-Sources.zip: OK
+Clean directory [temporary path redacted]
+Lean (version 4.19.0, arm64-apple-darwin23.6.0, commit 6caaee842e94, Release)
+ℹ [927/934] Built Universal.Pump
+info: ././././Universal/Pump.lean:184:0: 'Strip.walk_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [928/934] Built Universal.Concentration
+info: ././././Universal/Concentration.lean:303:0: 'Strip.concentration' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [929/934] Built Universal.Board
+ℹ [930/934] Built Universal.Machine
+info: ././././Universal/Machine.lean:190:0: 'Strip.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [931/934] Built Universal.Staircase
+info: ././././Universal/Staircase.lean:177:0: 'Strip.exact_stair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ././././Universal/Staircase.lean:178:0: 'Strip.staircase_periodicity' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [932/934] Built Universal.Sharp
+info: ././././Universal/Sharp.lean:58:0: 'Strip.staircase_concentration' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [933/934] Built Universal
+info: ././././Universal.lean:16:0: 'universal_staircase_pebbling' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.
+'universal_staircase_pebbling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.restated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.adjacency' depends on axioms: [propext, Classical.choice, Quot.sound]
+Universal.Concentration: 114 entries
+Universal.Pump: 72 entries
+Universal.Board: 119 entries
+Universal.Machine: 66 entries
+Universal.Staircase: 47 entries
+Universal.Sharp: 19 entries
+Universal: 1 entries
+Kernel replay passed for 358 safe total entries of 438.

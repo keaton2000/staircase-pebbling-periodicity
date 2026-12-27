@@ -1,0 +1,23 @@
+Aeronix-Liu/optimal-pebbling-on-trees	cef0bea0541ba484781c17db4617bfd2f389790b	22	False	paper/optimal-pebbling-on-trees.pdf
+AkihiM/c5-pebbling-lean	67623bfc64ea3a8107ccc59db17efde15bc55d99	37	False
+Appozai/Graph-Pebbling	fed80ee23d44562963c356486750fbfc039902fa	107	False
+JoniPulaj/automate-graph-pebbling-strategies	58f1eb22d6758925842a76bf0a8b0efecbd722e3	2	False
+ObuchiYuki/permutation-graph-pebbling	198c19f2294d46d536000e9b6c36f4af9f3f7d1d	16	False
+PalomarArchive/fireflyprotector--graham-pebbling-lean--2321a2ad2848	52a1a00a0d73bd28150dfe844b048105d9d7f19a	47	False
+Suzukiritsu/optimal-pebbling-census	7005f9b0de243a2023fa9bfcbb1e67fa021287d6	52	False
+TWildberger/formal-pebbling-and-tseitin-h1	6ac19ff2f8ca0dbf3778f824866721442470661d	11	False
+TWildberger/graham-pebbling-conjecture	952f7f06e4f2cf7b19f1e1f8e8947ba80430d05e	30	False
+bergwerf/pebbling	95725806ef692d6fc69721ffa20b5667cc57e336	24	False
+dominicflocco/Graph_Pebbling	31e75b58e47550cdb364d6f536be8cf129c73967	12632	False
+fireflyprotector/graham-pebbling-lean	52a1a00a0d73bd28150dfe844b048105d9d7f19a	47	False
+hynoph/pebbling	7162159e5b098f4b6f786a4879e7a4e5972a132a	31	False
+iimizu/ai-math-results	e2a6c1615a4fa58c3a4032a80d16f2bf8a705b2c	436	False	archives/staircase-s7-11.zip	results/2026-11-27-staircase-s7-11	results/2026-11-27-staircase-s7-11/README.md	results/2026-11-27-staircase-s7-11/StaircaseCounterexample.lean	results/2026-11-27-staircase-s7-11/StaircaseExactDraft.lean	results/2026-11-27-staircase-s7-11/certificate-verification.txt	results/2026-11-27-staircase-s7-11/check_lean_certificate.py	results/2026-11-27-staircase-s7-11/python-verification.txt	results/2026-11-27-staircase-s7-11/verify_s7_11.py	results/2026-12-01-erdos-oler/source/erdos-oler-work/periodic-boundary_ja.md
+keaton2000/staircase-pebbling-7	c3a0546c7448578790c15ce82234c90266d85ee5	52	False	Staircase7-All-Lengths.zip	Staircase7-Publication.zip	Staircase7-Publication.zip.sha256	manuscript/Staircase7.pdf	manuscript/Staircase7.typ
+keaton2000/staircase-pebbling-8	32bc98d57c6de6f0a416b4b073265d9e67a8b10e	67	False	Staircase8-Publication.zip	manuscript/Staircase8.pdf	manuscript/Staircase8.typ
+lajossoukup/pebbling	701cdd93dd19869a9b90947edd6361efd81cfc1f	13	False
+landonhugh/lemke-square-pebbling	215d49b0870278c690b52f2695798e50052c9ed6	500	False
+liyiliuxingyu/2026-12-19-graham-pebbling-conjecture-zh	7b8cb76a0367aac1737a3967302c326f01846537	237	False
+runze2026/Graph_Pebbling_Research	390e70c4828a2f73362a338b38fc7d7f2a693ec8	29	False
+wlundberg/target-pebbling-lean4	4b1e63c1a8ad240fbc1be97674fd9cfdcb8b3a9e	74	False
+yokoyama-lab/reversible-pebbling	6ee99d6b692ebb57702f49697058593b6686d2d9	3268	False	RevPebbling/CutOptimal.lean	RevPebbling/OptimalNormal.lean	projects/fixed-event-pebbling/lean/v15-main-2026-11-12to14/src/BypassOptimal.lean	projects/fixed-event-pebbling/lean/v15-main-2026-11-12to14/src/FamilyAllOptimal.lean	projects/fixed-event-pebbling/lean/v15-main-2026-11-12to14/src/OptimalIntermediate.lean	projects/fixed-event-pebbling/lean/v15-main-2026-11-12to14/src/PhysicalExactOptimum.lean
+yokoyama-lab/reversible-pebbling-exact-rate	0575dc1342af68627daf0278dc64ec99f2014f0c	119	False	RevPebbling/CutOptimal.lean	RevPebbling/OptimalNormal.lean
